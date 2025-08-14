@@ -1,0 +1,26 @@
+[
+  {
+    "span": "🚇",
+    "head": "Transportation",
+    "con1": "Delhi Metro (8 lines)",
+    "con2": "Indira Gandhi International Airport",
+    "con3": "Extensive bus network",
+    "con4": "Auto-rickshaws & taxis"
+  },
+  {
+    "span": "🌿 ",
+    "head": " Climate",
+    "con1": "Hot summers (Apr-Jun)",
+    "con2": "Monsoon season (Jul-Sep)",
+    "con3": "Pleasant winters (Oct-Mar)",
+    "con4": "Best time: Oct-Mar"
+  },
+  {
+    "span": "🏛️",
+    "head": "Government",
+    "con1": "National Capital Territory",
+    "con2": "Seat of Indian Government",
+    "con3": "Parliament House",
+    "con4": "Supreme Court of India"
+  }
+]

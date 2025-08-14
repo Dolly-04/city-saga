@@ -1,0 +1,85 @@
+
+.signup-page {
+    background: linear-gradient(135deg, #00b4d8, #0077b6);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup-container {
+    width: 1000px;
+    max-width: 420px;
+    background-color: #ffffff;
+    padding: 40px 60px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    height:auto;
+}
+
+.signup-container .signup-box h2 {
+    margin-bottom: 10px;
+}
+
+.signup-container .signup-box .tagline {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.signup-container form label {
+    display: block;
+    text-align: left;
+    font-weight: 500;
+    margin: 10px 0 5px;
+}
+
+.signup-container form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.signup-container form button {
+    width: 100%;
+    background-color: #0077b6;
+    color: white;
+    font-size: 16px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.signup-container form button:hover {
+    background-color: #005f8e;
+    cursor: pointer;
+}
+
+.signup-container .extras {
+    margin-top: 15px;
+}
+
+.signup-container .extras a {
+    text-decoration: none;
+    color: #0077b6;
+    font-size: 14px;
+}
+
+.signup-container .extras a:hover {
+    text-decoration: underline;
+}
+
+.signup-container .extras p {
+    cursor: pointer;
+    color: #0077b6;
+    font-size: 14px;
+}
+#error{
+    color:red;
+    margin-bottom: 10px;
+}

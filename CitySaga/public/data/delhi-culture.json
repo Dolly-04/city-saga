@@ -1,0 +1,44 @@
+[
+  {
+    "span": "🎭",
+    "head": "Arts & Theater",
+    "para": "Home to National School of Drama, Kathak Kendra, and numerous art galleries. Regular performances at India Habitat Centre and Kamani Auditorium.",
+    "p1": "🎪 Live Performances |",
+    "p2": "🎨 Art Exhibitions"
+  },
+  {
+    "span": "🎵",
+    "head": "Music & Dance",
+    "para": "Rich tradition of classical music and dance. Hosts major music festivals and is home to renowned musicians and dancers from across India.",
+    "p1": "🎼 Classical Music |",
+    "p2": "💃 Traditional Dance"
+  },
+  {
+    "span": "🎉",
+    "head": "Festivals",
+    "para": "Celebrates all major Indian festivals with great enthusiasm. Diwali, Holi, Eid, Dussehra, and Christmas are celebrated with equal fervor.",
+    "p1": "🪔 Diwali |",
+    "p2": "🌈 Holi"
+  },
+  {
+    "span": "📚",
+    "head": "Literature",
+    "para": "Literary capital with numerous publishing houses, bookstores, and literary festivals. Home to many renowned authors and poets.",
+    "p1": "📖 Book Fairs |",
+    "p2": "✍️ Poetry Sessions"
+  },
+  {
+    "span": "🏛️",
+    "head": "Museums",
+    "para": "Houses world-class museums including National Museum, Gandhi Smriti, and Crafts Museum showcasing India's rich heritage.",
+    "p1": "🏺 Artifacts |",
+    "p2": "🎨 Exhibitions"
+  },
+  {
+    "span": "🛍️",
+    "head": "Shopping",
+    "para": "From traditional bazaars to modern malls. Famous markets include Karol Bagh, Lajpat Nagar, and Sarojini Nagar for diverse shopping experiences.",
+    "p1": "🧵 Textiles |",
+    "p2": "💎 Handicrafts"
+  }
+]

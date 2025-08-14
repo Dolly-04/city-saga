@@ -1,0 +1,50 @@
+[
+    {
+        "span": "🏰",
+        "head": "Red Fort (Lal Qila)",
+        "para": "A UNESCO World Heritage site and symbol of India's independence. Built by Shah Jahan in 1648.",
+        "p1": "📍 Old Delhi |",
+        "p2": "🕐 9:30 AM - 4:30 PM",
+        "location": "https://www.google.com/maps?q=Red+Fort+Delhi"
+    },
+    {
+        "span": "🕌",
+        "head": "Jama Masjid",
+        "para": "One of India's largest mosques, built by Shah Jahan. Its courtyard can accommodate 25,000 worshippers at once.",
+        "p1": "📍 Old Delhi |",
+        "p2": "🕐 7:00 AM - 12:00 PM",
+        "location": "https://www.google.com/maps?q=Jama+Masjid+Delhi"
+    },
+    {
+        "span": "🏛️",
+        "head": "India Gate",
+        "para": "A war memorial dedicated to Indian soldiers. The 42-meter high arch is surrounded by beautiful gardens and is a popular picnic spot.",
+        "p1": "📍 Rajpath |",
+        "p2": "🕐 24 Hours",
+        "location": "https://www.google.com/maps?q=India+Gate+Delhi"
+    },
+    {
+        "span": "🏗️",
+        "head": "Qutub Minar",
+        "para": "A 73-meter tall minaret and UNESCO World Heritage site. Built in 1193, it's the tallest brick minaret in the world.",
+        "p1": "📍Mehrauli |",
+        "p2": "🕐 7:00 AM - 5:00 PM",
+        "location": "https://www.google.com/maps?q=Qutub+Minar+Delhi"
+    },
+    {
+        "span": "🏛️",
+        "head": "Lotus Temple",
+        "para": "A Bahá'í House of Worship known for its flower-like shape. Open to all regardless of religion, it's a symbol of unity and peace.",
+        "p1": "📍 Kalkaji |",
+        "p2": "🕐 9:00 AM - 7:00 PM",
+        "location": "https://www.google.com/maps?q=Lotus+Temple+Delhi"
+    },
+    {
+        "span": "🏰",
+        "head": "Humayun's Tomb",
+        "para": "The first garden-tomb on the Indian subcontinent and inspiration for the Taj Mahal. A masterpiece of Mughal architecture.",
+        "p1": "📍 Nizamuddin |",
+        "p2": "🕐 6:00 AM - 6:00 PM",
+        "location": "https://www.google.com/maps?q=Humayun's+Tomb+Delhi"
+    }
+]

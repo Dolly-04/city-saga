@@ -1,0 +1,312 @@
+.home-dv1 {
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    min-height: 600px;
+}
+
+.home-dv1 img {
+    height: 600px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.home-dv1 h1 {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-weight: bold;
+    font-size: 70px;
+    padding: 0 30px;
+    border-radius: 12px;
+    z-index: 3;
+    width: 80%;
+    margin: 0 auto;
+}
+
+ .home-dv1 p {
+    position: absolute;
+    top: 180px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 26px;
+    padding: 0 30px;
+    border-radius: 10px;
+    z-index: 3;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.home-dv1 a {
+    text-decoration: none;
+    color: white;
+}
+
+.home-btn1 {
+    position: absolute;
+    left: 50%;
+    top: 400px;
+    transform: translateX(-50%);
+    color: white;
+    background-color: #FF5722;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+    z-index: 4;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.home-h2 {
+    color: black;
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+    padding: 15px;
+}
+
+.home-dv2 {
+    text-align: center;
+    background-color: rgb(219, 226, 231);
+    padding: 20px 0;
+}
+.home-featured-cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.home-subdv {
+    background-color: #FFE0B2;
+    color: #212121;
+    max-width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    height: 430px;
+    transition: transform 0.3s;
+}
+
+.home-subdv:hover {
+    transform: scale(1.05);
+}
+
+.home-subdv h2 {
+    margin: 20px 0;
+}
+
+.home-subdv p {
+    margin-bottom: 20px;
+}
+
+.home-cities {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+.home-featured-cities img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.home-subdv button {
+    border: 1px solid rgb(238, 185, 120);
+    color: rgb(221, 95, 10);
+    font-size: 17px;
+    margin: 12px 0;
+    border-radius: 20px;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    padding: 7px;
+}
+
+.home-subdv button:hover {
+    color: orangered;
+    cursor: pointer;
+}
+
+.home-dv3 {
+    background-color: cornsilk;
+    padding: 40px 20px;
+}
+
+.home-h3 {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    margin-bottom: 40px;
+}
+
+.home-nav2 ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.75);
+}
+
+ .home-nav2 li:hover {
+    color: black;
+    cursor: pointer;
+}
+
+ .home-nav2 a {
+    text-decoration: none;
+    color: black;
+}
+ .home-must-visit {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 40px;
+    justify-content: center;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+ .home-must-visit div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    transition: border-left 0.3s;
+    min-width: 300px;
+    max-width: 300px;
+    flex: 0 0 300px;
+}
+
+ .home-must-visit div:hover {
+    border-left: 3px solid orangered;
+}
+
+.home-must-visit h2 {
+    padding: 10px 0 20px 0;
+    color: orangered;
+    font-size: 25px;
+}
+
+.home-must-visit p {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.home-must-visit span {
+    font-size: 18px;
+    margin-right: 10px;
+    margin-top: 12px;
+    display: inline-block;
+}
+
+#quality {
+    background-color: #E7E5E5;
+    border-radius: 10px;
+    padding: 4px;
+}
+
+ .home-dv4 {
+    background-color: #E5ECE5;
+    padding: 60px 20px;
+}
+
+ .home-dv4 h2 {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+ .home-table {
+    padding: 0 60px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.th,
+td {
+    border: 1px solid #ddd;
+    padding: 13px;
+    text-align: left;
+    font-size: 20px;
+}
+
+th {
+    background-color: #f2f2f2;
+    font-size: 23px;
+
+}
+
+ tr:hover {
+    background-color: #f1f1f1;
+}
+
+.home-dv5 {
+    background: linear-gradient(#8A530B, #EE9014, #E48F20);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.home-dv5 h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.home-dv5 p {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.home-book-tour {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.home-book-tour button {
+    padding: 10px 20px;
+    font-size: 20px;
+    color: white;
+    background: linear-gradient(#8A530B, #EE9014, #E48F20);
+    border: 2px solid white;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-book-tour button:hover {
+    background-color: #FFC107;
+    color: #212121;
+    cursor: pointer;
+}
+#btn5{
+    padding: 10px 20px;
+    font-size: 20px;
+    color: white;
+    background: linear-gradient(#8A530B, #EE9014, #E48F20);
+    border: 2px solid white;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+#btn5:hover {
+    background-color: #FFC107;
+    color: #212121;
+    cursor: pointer;
+}
+
+

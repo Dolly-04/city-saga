@@ -1,0 +1,528 @@
+
+
+.tours-dv1 {
+    background: linear-gradient(135deg, rgb(21, 77, 199), rgb(46, 46, 230), rgb(87, 87, 230));
+    color: white;
+    padding: 10px;
+    text-align: center;
+    /* margin-bottom: 50px; */
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.tours-dv1 h1 {
+    margin-top: 30px;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.tours-dv1 p {
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+.tours-form1 {
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto 35px auto;
+    background-color: rgb(253, 253, 253);
+    border-radius: 20px;
+    padding: 28px 18px 20px 18px;
+    box-sizing: border-box;
+    /* line-height: 70px; */
+    /* Remove fixed height to allow content to fit */
+}
+
+.tours-form1 label {
+    color: #222;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 10px;
+}
+
+/* .tours-form1 {
+    font-size: larger;
+} */
+
+#destiny,
+#travel-date,
+#duration,
+#travelers {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    width: 100%;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    transition: border 0.3s;
+}
+
+.tours-form1 button {
+    padding: 13px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, rgb(21, 77, 199), rgb(46, 46, 230), rgb(87, 87, 230));
+    margin-top: 20px;
+    border: none;
+    color: White;
+    font-weight: bold;
+    width: 80%;
+}
+.tours-form1 button:hover {
+    background: linear-gradient(135deg, rgb(21, 77, 199), rgb(46, 46, 230), rgb(87, 87, 230));
+    cursor: pointer;
+}
+
+.tours-subdv1 a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+    background-color: rgba(0, 123, 255, 0.4);
+    border: none;
+    border-radius: 18px;
+    padding: 6px;
+}
+
+.tours-dv2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.tours-dv2 h1 {
+    margin-top: 30px;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.tours-dv2 p {
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+.tours-four-cities {
+    border-radius: 20px;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 90%;
+    margin-left: 120px;
+}
+
+ .tours-four-cities-sub1 {
+    padding: 0;
+    font-size: 70px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    min-width: 350px;
+    max-width: 470px;
+    flex: 1 1 350px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    max-height:550px;
+}
+.tours-four-cities-sub1 span{
+    font-size:90px;
+    padding:40px ;
+}
+
+ .tours-four-cities-sub2 {
+    background: #fff;
+    margin-bottom: 20px;
+    text-align: left;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 30px 20px 20px 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    margin-top: 0;
+    line-height: 23px;
+}
+
+.tours-four-cities-sub2 h2 {
+    padding: 8px;
+    font-size: 30px;
+}
+
+.tours-four-cities-sub2 div {
+    display: flex;
+    gap: 8px;
+}
+
+.tours-four-cities-sub2 div h3 {
+    color: rgb(250, 250, 15);
+    margin-left: 170px;
+    margin-top: 5px;
+    font-size: 25px;
+}
+.tours-four-cities-sub2 p {
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.tours-four-cities-sub2 span {
+    font-size: 17px;
+    text-align: left;
+}
+
+
+#delhi {
+    background: linear-gradient(135deg, rgb(167, 24, 167), rgb(211, 78, 211), violet);
+}
+
+#chd {
+    background: linear-gradient(135deg, rgb(33, 93, 161), rgb(120, 168, 223), rgb(33, 93, 161));
+}
+
+#amritsar {
+    background: linear-gradient(135deg, rgb(167, 50, 69), rgb(204, 99, 116), rgb(238, 205, 211));
+}
+
+#varanasi {
+    background: linear-gradient(135deg, rgb(0, 0, 0), rgb(31, 25, 25, 0), rgb(51, 50, 50));
+}
+
+#visit {
+    margin-right: 5px;
+    font-size: medium;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, rgb(81, 122, 211), rgb(46, 46, 230), rgb(87, 87, 230));
+    color: white;
+    cursor: pointer;
+    margin-left: 70px;
+    text-decoration: none;
+    text-align: center;
+    width: 140px;
+    height:30px;
+}
+
+
+.tours-dv3 {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f5ecf4;
+    height: 700px;
+}
+
+.tours-dv3 h1 {
+    margin-top: 15px;
+    padding-top: 10px;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.tours-dv3 p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #555;
+    line-height: 1.5;
+}
+.tours-dv3 h2 {
+    font-size: 30px;
+    margin-bottom: 50px;
+    color: #222;
+}
+
+.tours-dv3-subdv1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.tours-package {
+    background-color: white;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    padding: 30px 25px;
+    width: 300px;
+    transition: transform 0.3s ease;
+    box-shadow: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tours-package:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tours-package span {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #7a7878;
+}
+
+.tours-package span#popular {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.tours-package h2 {
+    font-size: 24px;
+    margin: 6px 0;
+    color: #333;
+}
+
+.tours-package h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.tours-package ul {
+    list-style-type: disc;
+    padding-left: 0;
+    margin-bottom: 20px;
+    padding-left: 12px;
+
+}
+
+.tours-package ul li {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #444;
+    text-align: left;
+    padding-left: 7px;
+}
+
+.tours-package button {
+    align-self: stretch;
+    padding: 10px 16px;
+    font-size: 16px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tours-package button:hover {
+    background-color: #0056b3;
+}
+
+#popular {
+    position: relative;
+}
+
+.tours-package p {
+    position: absolute;
+    top: -10px;
+    left: 140px;
+    border-radius: 20px;
+    background-color: rgb(196, 53, 53);
+    padding: 6px;
+    color: white;
+    font-size: 12px;
+}
+
+.tours-dv4 {
+    text-align: center;
+    padding: 60px 20px;
+    height: 900px;
+}
+
+.tours-dv4 h1 {
+    margin-top: 10px;
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.tours-dv4 p {
+    font-size: 20px;
+    margin-bottom: 50px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.tours-dv4-subdv1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tours-dv4-subdv1>div {
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    box-shadow: 0.3s ease;
+    text-align: left;
+    height: 350px;
+}
+
+.tours-dv4-subdv1>div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.tours-dv4-subdv1 span {
+    font-size: 50px;
+    display: block;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.tours-dv4-subdv1 h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #333;
+    text-align: center;
+
+}
+
+.tours-dv4-subdv1 p {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #666;
+    line-height: 1.4;
+    text-align: center;
+
+}
+
+.tours-dv4-subdv1 ul {
+    list-style: disc;
+    padding: 20px;
+}
+
+.tours-dv4-subdv1 ul li {
+    font-size: 17px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.tours-dv4-subdv1 button {
+    margin-top: 12px;
+    margin-left: 200px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    font-size: 15px;
+    cursor: pointer;
+    background: rgb(238, 201, 201);
+}
+
+#flight {
+    background-color: rgb(252, 240, 242);
+}
+
+#transportation {
+    background-color: rgb(222, 243, 222);
+}
+
+#train {
+    background-color: rgb(239, 241, 221);
+}
+
+#bus {
+    background-color: rgb(241, 221, 241);
+}
+
+.tours-dv5 {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #3e63dd, #6f78e6, #8a8df0);
+    color: white;
+    margin-top: 150px;
+}
+
+
+.tours-dv5-subdv1 {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.tours-dv5 h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.tours-dv5 p {
+    font-size: 20px;
+    margin-bottom: 50px;
+    line-height: 1.6;
+    color: #f0f0f0;
+}
+
+
+
+ .tours-stories {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 25px 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    width: 300px;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+
+
+.tours-stories:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+.tours-stories span:first-of-type {
+    font-size: 18px;
+    color: #ffe600;
+    display: block;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.tours-stories p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    color: #f7f7f7;
+    text-align: center;
+
+}
+
+.tours-stories h3 {
+    margin: 8px 0 4px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+
+}
+
+.tours-stories span:last-of-type {
+    font-size: 24px;
+    text-align: center;
+    border-radius: 200px;
+    background-color: rgb(248, 51, 51);
+    padding: 6px;
+}
+.tours-stories h4{
+    color:yellow;
+}
+
+
+
